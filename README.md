@@ -1,6 +1,3 @@
-# torrentnado
-Forked from https://github.com/gaffner/PyBitTorrent
-
 ```text
  #######                                                                      
     #     ####  #####  #####  ###### #    # ##### #    #   ##   #####   ####  
@@ -10,3 +7,9 @@ Forked from https://github.com/gaffner/PyBitTorrent
     #    #    # #   #  #   #  #      #   ##   #   #   ## #    # #    # #    # 
     #     ####  #    # #    # ###### #    #   #   #    # #    # #####   ####  
 ```
+
+
+
+
+# Credits to all contributors to following repo
+Forked from https://github.com/gaffner/PyBitTorrent
