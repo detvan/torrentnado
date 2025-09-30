@@ -18,7 +18,7 @@ def main():
 
     # Create client from the BitTorrent Meta File
     torrent_client = TorrentClient(torrent=args.torrent, max_peers=args.max_peers,
-                                   use_progress_bar=args.use_progress_bar, peers_file=args.peers,
+                                   use_progress_bar=args.use_progress_bar,
                                    output_dir=args.output_directory)
 
     # Start downloading the file
